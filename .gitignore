@@ -1,0 +1,6 @@
+vaspout.h5
+*.o
+*.so
+*.dylib
+vaspouth5plugin_test
+.vscode/
