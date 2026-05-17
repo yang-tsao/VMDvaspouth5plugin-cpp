@@ -7,7 +7,7 @@ A VMD (Visual Molecular Dynamics) molfile plugin to read VASP `vaspout.h5` files
 - **HDF5 Library**: Ensure HDF5 is installed on your system.
     - use `brew install hdf5` to install it on macOS.
 - **h5c++ compiler**: The `h5c++` wrapper is used for building to handle HDF5 dependencies.
-- **C++17 Compiler**: A compiler supporting C++14 (required by HighFive).
+- **C++14 Compiler**: A compiler supporting C++14 (required by HighFive).
 
 ## Project Structure
 
